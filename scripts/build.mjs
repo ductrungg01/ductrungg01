@@ -41,7 +41,7 @@ const TILES = [
   ['tanks', 'TANKS', 'TANK BATTLES · UNITY · C#', C.green],
   ['boids', 'BOIDS', 'FLOCKING SIMULATION · UNITY', C.purple],
 ];
-const BUTTONS = [['portfolio', 'PORTFOLIO', C.pink], ['linkedin', 'LINKEDIN', C.cyan]];
+const BUTTONS = [['portfolio', 'PORTFOLIO', C.pink], ['linkedin', 'LINKEDIN', C.cyan], ['call', 'BOOK A 30-MIN CALL', C.yellow]];
 /* ========================================================== */
 
 const OUT = new URL('../assets/', import.meta.url);

@@ -4,6 +4,7 @@
 
 <a href="https://ductrungg-portfolio.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40"/></a>
 <a href="https://www.linkedin.com/in/ductrung01/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
+<a href="https://calendly.com/se-vuductrung-work/30min"><img src="assets/btn-call.svg" alt="Book a 30-minute call" height="40"/></a>
 
 <img src="assets/about.svg" alt="Player status: Vu Duc Trung, game developer, trained at UIT, VNU-HCM. Off-duty: badminton, football, billiards and terrariums." width="100%"/>
 
