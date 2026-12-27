@@ -10,7 +10,7 @@
 
 <img src="assets/about.svg" alt="Player status: Vu Duc Trung, game developer, trained at UIT, VNU-HCM. Off-duty: badminton, football, billiards and terrariums." width="100%"/>
 
-<img src="assets/inventory.svg" alt="Inventory: Unreal, C++, Unity, C#, Three.js, TypeScript, JavaScript, Python, AI, NLP" width="100%"/>
+<img src="assets/inventory.svg" alt="Inventory: Unreal, C++, Unity, C#, Java, Algorithm, TypeScript, Python, AI, NLP" width="100%"/>
 
 <img src="assets/quests.svg" alt="Quest log. Active: Knightfall, Learn Rust, C++ notes. Done: NiceEngine, Flappy Bird." width="100%"/>
 
