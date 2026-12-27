@@ -14,12 +14,12 @@
 
 <img src="assets/stages.svg" alt="Select stage" width="100%"/>
 
-<a href="https://github.com/ductrungg01/Knightfall"><img src="assets/stage-knightfall.svg" alt="Knightfall: soulslike prototype, Unreal Engine 5, C++" width="418"/></a>
-<a href="https://github.com/ductrungg01/NiceEngine"><img src="assets/stage-niceengine.svg" alt="NiceEngine: 2D game engine, Java, OpenGL" width="418"/></a>
-<a href="https://github.com/ductrungg01/SkyGuardian"><img src="assets/stage-skyguardian.svg" alt="SkyGuardian: rail shooter, Unity, C#" width="418"/></a>
-<a href="https://github.com/ductrungg01/Boost"><img src="assets/stage-boost.svg" alt="Boost: rocket game, Unity, C#" width="418"/></a>
-<a href="https://github.com/ductrungg01/Tanks"><img src="assets/stage-tanks.svg" alt="Tanks: tank battles, Unity, C#" width="418"/></a>
-<a href="https://github.com/ductrungg01/BoidSimulation"><img src="assets/stage-boids.svg" alt="Boid Simulation: flocking behavior, Unity" width="418"/></a>
+<a href="https://github.com/ductrungg01/Knightfall"><img src="assets/stage-knightfall.svg" alt="Knightfall: soulslike prototype, Unreal Engine 5, C++" width="405"/></a>
+<a href="https://github.com/ductrungg01/NiceEngine"><img src="assets/stage-niceengine.svg" alt="NiceEngine: 2D game engine, Java, OpenGL" width="405"/></a>
+<a href="https://github.com/ductrungg01/SkyGuardian"><img src="assets/stage-skyguardian.svg" alt="SkyGuardian: rail shooter, Unity, C#" width="405"/></a>
+<a href="https://github.com/ductrungg01/Boost"><img src="assets/stage-boost.svg" alt="Boost: rocket game, Unity, C#" width="405"/></a>
+<a href="https://github.com/ductrungg01/Tanks"><img src="assets/stage-tanks.svg" alt="Tanks: tank battles, Unity, C#" width="405"/></a>
+<a href="https://github.com/ductrungg01/BoidSimulation"><img src="assets/stage-boids.svg" alt="Boid Simulation: flocking behavior, Unity" width="405"/></a>
 
 <img src="assets/footer.svg" alt="Continue? Thanks for playing." width="100%"/>
 
