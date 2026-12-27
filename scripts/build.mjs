@@ -3,10 +3,10 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { C, Grid, text, textMid, textEnd, textWidth, showDuring, frames, slide, blink, rng, doc, frame } from './pixel.mjs';
 
 /* ================= EDIT YOUR CONTENT HERE ================= */
-const NAME = 'DUC TRUNG';
+const NAME = 'TRUNG VU';
 const TAGLINE = 'UNREAL · UNITY · THREE.JS · AI';
 const STATUS = [
-  ['NAME', 'VŨ ĐỨC TRUNG'],
+  ['NAME', 'VU DUC TRUNG'],
   ['CLASS', 'GAME DEVELOPER'],
   ['TRAINED AT', 'UIT, VNU-HCM'],
   ['GRINDING', 'C++ AND ALGORITHMS'],
@@ -41,7 +41,7 @@ const TILES = [
   ['tanks', 'TANKS', 'TANK BATTLES · UNITY · C#', C.green],
   ['boids', 'BOIDS', 'FLOCKING SIMULATION · UNITY', C.purple],
 ];
-const BUTTONS = [['portfolio', 'PORTFOLIO', C.pink], ['linkedin', 'LINKEDIN', C.cyan], ['demo', 'ENGINE DEMO', C.yellow]];
+const BUTTONS = [['portfolio', 'PORTFOLIO', C.pink], ['linkedin', 'LINKEDIN', C.cyan]];
 /* ========================================================== */
 
 const OUT = new URL('../assets/', import.meta.url);
@@ -178,7 +178,7 @@ function banner() {
   s += shadowText('STAGE 01', 880 - 56 - textWidth('STAGE 01', 2), 24, '#FFFFFF');
   // stepped transparent corners
   const mask = `<clipPath id="r"><path d="M12 0h856v4h4v4h4v4h4v312h-4v4h-4v4h-4v4h-856v-4h-4v-4h-4v-4h-4v-312h4v-4h4v-4h4z"/></clipPath>`;
-  save('banner', doc(880, 336, 'Duc Trung, game developer. An endless runner through a neon city at night.', mask + `<g clip-path="url(#r)">${s}</g>`));
+  save('banner', doc(880, 336, 'Trung Vu, game developer. An endless runner through a neon city at night.', mask + `<g clip-path="url(#r)">${s}</g>`));
 }
 
 /* ================= panels ================= */

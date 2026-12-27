@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Duc Trung, game developer. A pixel hero runs through a neon city, jumping crates and collecting coins." width="100%"/>
+<img src="assets/banner.svg" alt="Trung Vu, game developer. A pixel hero runs through a neon city, jumping crates and collecting coins." width="100%"/>
 
 <a href="https://ductrungg-portfolio.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="40"/></a>
 <a href="https://www.linkedin.com/in/ductrung01/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
-<a href="https://youtu.be/p5bMdo5rdyU"><img src="assets/btn-demo.svg" alt="NiceEngine demo video" height="40"/></a>
 
-<img src="assets/about.svg" alt="Player status: Vũ Đức Trung, game developer, trained at UIT, VNU-HCM. Off-duty: badminton, football, billiards and terrariums." width="100%"/>
+<img src="assets/about.svg" alt="Player status: Vu Duc Trung, game developer, trained at UIT, VNU-HCM. Off-duty: badminton, football, billiards and terrariums." width="100%"/>
 
 <img src="assets/inventory.svg" alt="Inventory: Unreal, C++, Unity, C#, Three.js, TypeScript, JavaScript, Python, AI, NLP" width="100%"/>
 
