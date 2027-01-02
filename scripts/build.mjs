@@ -4,7 +4,7 @@ import { C, Grid, text, textMid, textEnd, textWidth, showDuring, frames, slide, 
 
 /* ================= EDIT YOUR CONTENT HERE ================= */
 const NAME = 'TRUNG VU';
-const TAGLINE = 'UNREAL · UNITY · THREE.JS · AI';
+const TAGLINE = 'UNREAL · UNITY · ALGORITHM · AI';
 const STATUS = [
   ['NAME', 'VU DUC TRUNG'],
   ['CLASS', 'GAME DEVELOPER'],
@@ -26,12 +26,13 @@ const ITEMS = [
   ['AI', 'ai', 'COMPANION NPC. STILL LEARNING THE MAP.'],
   ['NLP', 'nlp', 'TEACHES MACHINES TO READ THE QUEST TEXT.'],
 ];
+// id (file name), status, name, description. Each row is its own image so README.md can link it to its repo.
 const QUESTS = [
-  ['ACTIVE', 'KNIGHTFALL', 'BUILD A SOULSLIKE PROTOTYPE IN UNREAL AND C++'],
-  ['ACTIVE', 'LEARN RUST', 'READ THE RUST BOOK, FIGHT THE BORROW CHECKER'],
-  ['ACTIVE', 'C++ NOTES', 'DATA STRUCTURES, ALGORITHMS, SMART POINTERS'],
-  ['DONE', 'NICEENGINE', 'CO-OP: WRITE A 2D GAME ENGINE FROM SCRATCH IN JAVA'],
-  ['DONE', 'FLAPPY BIRD', 'CLONE IT IN UNITY IN TWO HOURS'],
+  ['knightfall', 'ACTIVE', 'KNIGHTFALL', 'BUILD A SOULSLIKE PROTOTYPE IN UNREAL AND C++'],
+  ['niceengine', 'DONE', 'NICEENGINE', 'CO-OP: WRITE A 2D GAME ENGINE FROM SCRATCH IN JAVA'],
+  ['editor', 'DONE', 'GAMEDEV EDITOR', 'CO-OP: MAP EDITOR FOR THE UIT GAME DEV COURSE'],
+  ['clonebullet', 'DONE', 'CLONEBULLET', 'UNITY SHOOTER WITH BOUNCING, MULTIPLYING BULLETS'],
+  ['flappybird', 'DONE', 'FLAPPY BIRD', 'CLONE IT IN UNITY IN TWO HOURS'],
 ];
 const TILES = [
   ['knightfall', 'KNIGHTFALL', 'SOULSLIKE · UNREAL 5 · C++', C.pink],
@@ -246,15 +247,15 @@ function inventory() {
 }
 
 function quests() {
-  const W = 880, ROW = 54, H = 82 + QUESTS.length * ROW;
-  let s = frame(0, 0, W, H) + header('QUEST LOG', W, C.yellow);
-  QUESTS.forEach(([st, n, d], i) => {
-    const y = 74 + i * ROW, done = st === 'DONE', c = done ? C.green : C.yellow;
-    s += `<path fill="${C.line}" d="M28 ${y + 4}h28v28h-28z"/><path fill="${C.ink}" d="M32 ${y + 8}h20v20h-20z"/>`;
-    s += done ? text('✓', 34, y + 11, c, 3) : `<g><path fill="${c}" d="M38 ${y + 14}h8v8h-8z"/>${blink(1.2)}</g>`;
-    s += text(n, 76, y + 1, done ? C.dim : C.text) + text(d, 76, y + 23, C.dim) + textEnd(st, W - 32, y + 11, c);
-  });
-  save('quests', doc(W, H, 'Quest log. ' + QUESTS.map((q) => q.join(': ')).join('. '), s));
+  const W = 880, H = 64;
+  save('quests', doc(W, H, 'Quest log', frame(0, 0, W, H) + textMid('QUEST LOG', W / 2, 22, C.yellow, 3)));
+  for (const [id, st, n, d] of QUESTS) {
+    const done = st === 'DONE', c = done ? C.green : C.yellow;
+    let s = frame(0, 0, W, H) + `<path fill="${C.line}" d="M28 18h28v28h-28z"/><path fill="${C.ink}" d="M32 22h20v20h-20z"/>`;
+    s += done ? text('✓', 34, 25, c, 3) : `<g><path fill="${c}" d="M38 28h8v8h-8z"/>${blink(1.2)}</g>`;
+    s += text(n, 76, 15, C.text) + text(d, 76, 37, C.dim) + textEnd(st, W - 32, 25, c);
+    save('quest-' + id, doc(W, H, `${n}: ${d}. ${st}`, s));
+  }
 }
 
 function stageHeader() {
